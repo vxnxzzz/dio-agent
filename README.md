@@ -1,7 +1,9 @@
 # DIO Agent — Análise de Vulnerabilidades
 
+Autor: Vinicius Andrade
+
 **Projeto de estudo em cibersegurança**  
-**Tema:** especialização de um agente com uma skill de análise de vulnerabilidades  
+**Tema:** especialização de um agente com skill de análise de vulnerabilidades  
 **Ambiente proposto:** Hermes, VS Code e DIO Agent
 
 ## 1. Apresentação
@@ -138,8 +140,10 @@ A especialização estará efetivamente validada quando for integrada ao ambient
 
 ## 11. Referências
 
-DIO. **DIO Agent: repositório-base**. GitHub. Disponível em: <https://github.com/digitalinnovationone/dio-agent>. Acesso em: 19 dez. 2026.
+Video aulas DIO SANTANDER - Cibersegurança do zero a prática
 
-OWASP FOUNDATION. **SQL Injection**. OWASP Cheat Sheet Series. Disponível em: <https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html>. Acesso em: 19 dez. 2026.
+DIO. **DIO Agent: repositório-base**. GitHub.
 
-PYTHON SOFTWARE FOUNDATION. **sqlite3 — DB-API 2.0 interface for SQLite databases**. Python Documentation. Disponível em: <https://docs.python.org/3/library/sqlite3.html>. Acesso em: 19 dez. 2026.
+OWASP FOUNDATION. **SQL Injection**. OWASP Cheat Sheet Series. 
+
+PYTHON SOFTWARE FOUNDATION. **sqlite3 — DB-API 2.0 interface for SQLite databases**. Python Documentation. 
